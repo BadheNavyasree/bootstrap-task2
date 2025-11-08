@@ -31,10 +31,10 @@ Live Website URL:
 
 ## Technologies Used
  Feature & Technology 
- UI Framework - Bootstrap 5.3 
- Templating Engine - Nunjucks 
- Build Tool - Gulp 
- Deployment - GitHub Pages 
+ UI Framework - Bootstrap 5.3,
+ Templating Engine - Nunjucks,
+ Build Tool - Gulp,
+ Deployment - GitHub Pages,
  Language - HTML, CSS, JavaScript 
 
 
