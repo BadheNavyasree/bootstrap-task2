@@ -11,8 +11,7 @@ The main goal of this task was to **rebuild the UI from Task 1** using:
 ---
 
 ## Live Demo
-Live Website URL:  
-👉 **https://badhenavyasree.github.io/bootstrap-task2/**
+Live Website URL: https://badhenavyasree.github.io/bootstrap-task2/
 
 (This site is deployed using the **/docs** folder because GitHub Pages for project sites only supports root or docs folders.)
 
